@@ -1,3 +1,3 @@
-Welcome to the (https://github.com/Cristie/edx-platform)[edx-platform] wiki.
+Welcome to the https://github.com/Cristie/edx-platform)[edx-platform] wiki.
 
 Copyright (c) Christine Sindelar. All Rights Reserved.
